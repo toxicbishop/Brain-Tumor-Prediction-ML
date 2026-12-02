@@ -7,7 +7,7 @@ scikit-learn==1.9.1
 pillow==13.0.0
 streamlit==1.67.0
 plotly==7.1.0
-opencv-python-headless==4.10.0.84
+opencv-python-headless==5.1.0.95
 python-dotenv==1.2.4
 kagglehub==1.0.3
 pyngrok==9.1.3
