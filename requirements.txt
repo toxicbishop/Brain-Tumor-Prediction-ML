@@ -1,4 +1,4 @@
-tensorflow==2.18.0
+tensorflow==2.22.0
 numpy==1.26.4
 pandas==3.0.6
 matplotlib==3.11.2
