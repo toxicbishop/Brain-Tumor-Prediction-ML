@@ -13,5 +13,5 @@ kagglehub==1.0.3
 pyngrok==9.1.5
 google-genai>=3.6.1
 kaggle==2.2.3
-tornado==6.6.1
+tornado==6.6.2
 pytest==9.2.0
