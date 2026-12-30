@@ -8,7 +8,7 @@ pillow==13.0.0
 streamlit==1.68.0
 plotly==7.2.0
 opencv-python-headless==4.10.0.84
-python-dotenv==1.2.4
+python-dotenv==1.2.5
 kagglehub==1.0.3
 pyngrok==9.1.5
 google-genai>=3.12.0
